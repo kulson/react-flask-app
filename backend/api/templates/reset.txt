@@ -1,0 +1,9 @@
+Dzień dobry,
+
+Aby zmienić hasło, kliknij tutaj:
+{{ url_for('reset_password', token=token, _external=True) }}
+
+Jeżeli nie prosiłeś o zmianę hasła, zignoruj tę wiadomość.
+
+Z poważaniem,
+Zarabiaj Z Ubrań

@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css?family=Lato");
+
+.App {
+    font-family: "Lato";
+    padding: 0;
+}
+
+.Header {
+    border-bottom: 1px solid #ffffff;
+}
+
+.InputField {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
