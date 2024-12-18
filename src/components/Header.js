@@ -39,7 +39,7 @@ export default function Header() {
   return (
     <Navbar sticky="top" className="Header">
       <Container>
-        <Navbar.Brand>Zarabiaj Z Ubrań</Navbar.Brand>
+        <Navbar.Brand>Strona</Navbar.Brand>
         <Nav className="me-auto">
           <Nav.Link href="/">Strona Główna</Nav.Link>
           <Nav.Link href="/course">Kurs</Nav.Link>
